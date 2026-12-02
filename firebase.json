@@ -13,7 +13,8 @@
       ],
       "predeploy": [
         "pnpm --filter @camp42/backend build"
-      ]
+      ],
+      "runtime": "nodejs26"
     }
   ],
   "hosting": {

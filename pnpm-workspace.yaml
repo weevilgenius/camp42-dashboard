@@ -3,16 +3,18 @@ packages:
   - shared
   - mocks
 permissions:
-  '@firebase/util':
-    build: true
-  '@google/genai':
-    build: false # postinstall hook is a noop placeholder
-  esbuild:
-    build: true
-  protobufjs:
-    build: true
-  unrs-resolver:
-    build: true
+  unused: warn
+  rules:
+    '@firebase/util':
+      build: true
+    '@google/genai':
+      build: false # postinstall hook is a noop placeholder
+    esbuild:
+      build: true
+    protobufjs:
+      build: true
+    unrs-resolver:
+      build: true
 autoDedupe: true
 saveTypes: true
 peerDependencyRules:

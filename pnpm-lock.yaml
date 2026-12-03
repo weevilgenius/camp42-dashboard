@@ -211,8 +211,8 @@ snapshots:
 					"version": "10.16.0",
 				},
 				"eslint-plugin-storybook": {
-					"specifier": "^11.0.0",
-					"version": "11.0.0",
+					"specifier": "^11.0.1",
+					"version": "11.0.1",
 				},
 				"eslint-plugin-unused-imports": {
 					"specifier": "^4.4.1",
@@ -295,12 +295,12 @@ snapshots:
 					"version": "1.65.2",
 				},
 				"@storybook/addon-a11y": {
-					"specifier": "^11.0.0",
-					"version": "11.0.0",
+					"specifier": "^11.0.1",
+					"version": "11.0.1",
 				},
 				"@storybook/web-components-vite": {
-					"specifier": "^11.0.0",
-					"version": "11.0.0",
+					"specifier": "^11.0.1",
+					"version": "11.0.1",
 				},
 				"@testing-library/dom": {
 					"specifier": "^10.4.2",
@@ -335,8 +335,8 @@ snapshots:
 					"version": "7.3.0",
 				},
 				"storybook": {
-					"specifier": "^11.0.0",
-					"version": "11.0.0",
+					"specifier": "^11.0.1",
+					"version": "11.0.1",
 				},
 				"vite": {
 					"specifier": "^8.4.1",
@@ -2593,12 +2593,12 @@ snapshots:
 			"integrity": "sha512-pWoZywizMilenLfQcpE9bjaqi7WKiQXJB42cxvmSPwYS76U776wJ7B5QQ0P28yVit1vpHuFZzq1CtfVFv32jaQ==",
 		},
 
-		"@storybook/addon-a11y@11.0.0": {
-			"integrity": "sha512-k+a69+gWhJ2frYm6pLSNfjmrXHYXKLWFP98iFKFWUEk+4eInJXsDbHmBtIIWKP/GuOo2kp6P4YAoF3JIwQNgDQ==",
+		"@storybook/addon-a11y@11.0.1": {
+			"integrity": "sha512-xlQQe3eYpgIF/X9sIy42MkmOJsaDKJwD7FvDz9RAgHaBmxn89SrPyGUVk0UduJMAgDQpwSmdI2uWqJvWGIR0hw==",
 			"peerDependencies": {
 				"storybook": {
-					"specifier": "^11.0.0",
-					"version": "11.0.0",
+					"specifier": "^11.0.1",
+					"version": "11.0.1",
 				},
 			},
 			"dependencies": {
@@ -2606,12 +2606,12 @@ snapshots:
 			},
 		},
 
-		"@storybook/builder-vite@11.0.0": {
-			"integrity": "sha512-sXfI9g6/ChXRLhvrkjJMiDcouXSXSp03DgrEhfJNWH/6BTQXVVue+imRutrPBeqR0WrOH0zugnws+WKJ0lDFXw==",
+		"@storybook/builder-vite@11.0.1": {
+			"integrity": "sha512-7aXqw/QTkgUmGpdWdjSXRsxkXXxWu3ZseVFojGrDJTVfQZX7aeJOA89vMEfHJRPNpIZb4WkUvE2D9XB33mO0nw==",
 			"peerDependencies": {
 				"storybook": {
-					"specifier": "^11.0.0",
-					"version": "11.0.0",
+					"specifier": "^11.0.1",
+					"version": "11.0.1",
 				},
 				"vite": {
 					"specifier": "^6.3.0 || ^7.0.0 || ^8.0.0",
@@ -2634,16 +2634,16 @@ snapshots:
 			},
 		},
 
-		"@storybook/web-components-vite@11.0.0": {
-			"integrity": "sha512-+FYz6TkMw5W0LERcarvM3yWk1XbPXyPsCtcOg/KaSOea95bqAKu7Pdr7BXGkTs566x4zKd+BzMRvhDG1MsqeCw==",
+		"@storybook/web-components-vite@11.0.1": {
+			"integrity": "sha512-IwLFHeYvk6+Tg2weDut0N3jzXi3kmUBd7NLSLn+p6MfRginRzhiArtEpuov1Ea25FNuYi5e+52i1AaIs5zvyCA==",
 			"peerDependencies": {
 				"lit": {
 					"version": "3.3.3",
 					"below": true,
 				},
 				"storybook": {
-					"specifier": "^11.0.0",
-					"version": "11.0.0",
+					"specifier": "^11.0.1",
+					"version": "11.0.1",
 				},
 				"typescript": {
 					"specifier": "^5.9.0 || ^6.0.0 || ^7.0.0",
@@ -2655,21 +2655,21 @@ snapshots:
 				},
 			},
 			"dependencies": {
-				"@storybook/builder-vite": "11.0.0",
-				"@storybook/web-components": "11.0.0",
+				"@storybook/builder-vite": "11.0.1",
+				"@storybook/web-components": "11.0.1",
 			},
 		},
 
-		"@storybook/web-components@11.0.0": {
-			"integrity": "sha512-ZZJyHo33eu6jG5VKuK864HS29v+HyR6Pf1TXtKgozv5bSAwGmIEcdi6B2k3eOp8bvXP8JFkI0SQiq3/pujBs0Q==",
+		"@storybook/web-components@11.0.1": {
+			"integrity": "sha512-lBdXcSMhxD+pubC4i+0sxIhu1b5g73heX9zG0HtCr/ZS5SIzggtymNEUMqSvOmefMY5UJF/cR5ho2cAqWdB8tA==",
 			"peerDependencies": {
 				"lit": {
 					"specifier": "^2.0.0 || ^3.0.0",
 					"version": "3.3.3",
 				},
 				"storybook": {
-					"specifier": "^11.0.0",
-					"version": "11.0.0",
+					"specifier": "^11.0.1",
+					"version": "11.0.1",
 				},
 				"typescript": {
 					"specifier": "^5.9.0 || ^6.0.0 || ^7.0.0",
@@ -3899,8 +3899,8 @@ snapshots:
 			"engines": {"node": ">=10"},
 		},
 
-		"eslint-plugin-storybook@11.0.0": {
-			"integrity": "sha512-aZUDZdNHmRaiG6TPzTO/3r4K6Jhwx2HEW8SB2nDXcfzRymYhrI7fxF7cU2LQKN2I8Rz4PoGNE/J69A29Ms6gag==",
+		"eslint-plugin-storybook@11.0.1": {
+			"integrity": "sha512-SPCPRU+lKgH+VQT/DuWgZNZrEF0pXAdfODYxNz6XEoiqdXx9/5slYi37gjjz2eCqUnEBArqiZ+Vz6A7r1a5sYw==",
 			"peerDependencies": {
 				"eslint": {
 					"specifier": ">=8",
@@ -5859,8 +5859,8 @@ snapshots:
 			"integrity": "sha512-OtU/EgQ1kIm5KwqQpBC6ZEMXrZRui11w8zgfTWp8cdO9B8OaPsbA8bTHO2P+HNo1VlUTGMVBwPhydu6poeXiag==",
 		},
 
-		"storybook@11.0.0": {
-			"integrity": "sha512-FB2LdpMaD/7NaOQlbVkiDZ61boAjAybGqS4RXFFvfSDimxYyHE9f55T67mBy3Le5AaA2A5HRATS4Nn2BWgGBfg==",
+		"storybook@11.0.1": {
+			"integrity": "sha512-QA5xKmWtVV3rEuz3DevLvSiluinVfEvOKhJZCXSg9D5/A/dkaegb2yPtS224mTKGafb7UfLUKp+iOvC2y9S6dg==",
 			"hasBin": true,
 			"peerDependencies": {
 				"@types/react": {

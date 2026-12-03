@@ -307,8 +307,8 @@ snapshots:
 					"version": "10.4.2",
 				},
 				"@testing-library/user-event": {
-					"specifier": "^14.6.13",
-					"version": "14.6.13",
+					"specifier": "^14.6.14",
+					"version": "14.6.14",
 				},
 				"@types/mithril": {
 					"specifier": "^2.2.9",
@@ -2723,8 +2723,8 @@ snapshots:
 			},
 		},
 
-		"@testing-library/user-event@14.6.13": {
-			"integrity": "sha512-2LVZGptuB5un1Cu/u31o9adkCwbsUTMp4B4p04xupI7uobvTIpgKidSdShqZiReo/mQmvR9xjgdgTgge4oAbYA==",
+		"@testing-library/user-event@14.6.14": {
+			"integrity": "sha512-N2IuJHrFLa4uEpVzOqMjwoFJ26PLjbEZnX+8ogaDKRcKyKGb5WviZW4IZ1zOQZJzIZGpB0ESkG4QTjJ4ViiYtA==",
 			"engines": {"node": ">=12", "npm": ">=6"},
 			"peerDependencies": {
 				"@testing-library/dom": {

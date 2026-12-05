@@ -248,8 +248,8 @@ snapshots:
 					"version": "5.0.5",
 				},
 				"@google/genai": {
-					"specifier": "^3.6.1",
-					"version": "3.6.1",
+					"specifier": "^3.7.0",
+					"version": "3.7.0",
 				},
 				"firebase-admin": {
 					"specifier": "^14.5.1",
@@ -1578,8 +1578,8 @@ snapshots:
 			},
 		},
 
-		"@google/genai@3.6.1": {
-			"integrity": "sha512-DQIkZkl+VoZc+RUSaJ41vRuywjQDpP0t/oUf5/ddQhNW6JsPjVULW2EgHmuJ1mrr6ACtrmUdPlqtNXF1yfKySg==",
+		"@google/genai@3.7.0": {
+			"integrity": "sha512-WiPge/smwzi7Mzg9q1UrUs5R9nNWkpvLf0eBwcBz3FPHomygGFnJ7A9/BxTNgyvr26Jx/kBpURSMa+nB7DBe/g==",
 			"engines": {"node": ">=22.0.0"},
 			"peerDependencies": {
 				"@modelcontextprotocol/sdk": {

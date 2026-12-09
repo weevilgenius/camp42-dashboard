@@ -20,7 +20,7 @@ saveTypes: true
 overrides:
   "@lit-labs/ssr@4.1.0>@types/node:peer": ">=20.0.0 <25.0.0 || ^26.0.0"
 lockfile:
-  format: v13
+  format: v9
   includeResolutionSettings: true
 skills:
   dirs:

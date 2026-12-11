@@ -30,7 +30,7 @@
   },
   "devDependencies": {
     "@camp42/mocks": "workspace:*",
-    "@playwright/test": "^1.65.2",
+    "@playwright/test": "^1.66.0",
     "@storybook/addon-a11y": "^11.0.4",
     "@storybook/web-components-vite": "^11.0.4",
     "@testing-library/dom": "^10.4.2",

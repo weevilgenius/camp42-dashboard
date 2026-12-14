@@ -20,9 +20,7 @@ updates:
         patterns:
           - vitest
           - happy-dom
-          - sinon
           - "@vitest/*"
-          - "@testing-library/*"
       lint:
         patterns:
           - "@eslint/js"

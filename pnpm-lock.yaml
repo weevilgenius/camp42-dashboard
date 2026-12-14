@@ -274,10 +274,10 @@ importers:
         version: 1.66.0
       '@storybook/addon-a11y':
         specifier: ^11.0.4
-        version: 11.0.4(storybook@11.0.4(@types/react@19.3.3)(react@19.3.1))
+        version: 11.0.4(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))
       '@storybook/web-components-vite':
-        specifier: ^11.0.4
-        version: 11.0.4(@typescript/typescript6@6.0.2)(lit@3.3.3)(storybook@11.0.4(@types/react@19.3.3)(react@19.3.1))(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.15))
+        specifier: ^11.0.5
+        version: 11.0.5(@typescript/typescript6@6.0.2)(lit@3.3.3)(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.15))
       '@testing-library/dom':
         specifier: ^10.4.2
         version: 10.4.2
@@ -304,7 +304,7 @@ importers:
         version: 7.3.0(rolldown@1.4.0)
       storybook:
         specifier: ^11.0.4
-        version: 11.0.4(@types/react@19.3.3)(react@19.3.1)
+        version: 11.0.5(@types/react@19.3.3)(react@19.3.1)
       vite:
         specifier: ^8.4.2
         version: 8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.15)
@@ -1462,10 +1462,10 @@ packages:
     peerDependencies:
       storybook: ^11.0.4
 
-  '@storybook/builder-vite@11.0.4':
-    resolution: {integrity: sha512-odEg+ba6xyTDE6hHjb30DbrAFJZeJKartUjTc/zmBpaC4M6vNV3lLJ79Cv0ozGEZVDMDEIW0ryYY4ZH3H3AK2g==}
+  '@storybook/builder-vite@11.0.5':
+    resolution: {integrity: sha512-ItSJsFVEwtuVYb/ZJqyIwjj/tkOZePYaQXS2aJ9E+dp+9MsYyGScXRz8UPg85AJrtxdhdpdgLrvMK6guBZCcLA==}
     peerDependencies:
-      storybook: ^11.0.4
+      storybook: ^11.0.5
       vite: ^6.3.0 || ^7.0.0 || ^8.0.0
 
   '@storybook/global@5.0.0':
@@ -1476,18 +1476,18 @@ packages:
     peerDependencies:
       react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
 
-  '@storybook/web-components-vite@11.0.4':
-    resolution: {integrity: sha512-Y7UQBxdT1GqmbROZbKHTgE1VnduUinvY2nnnMapLHwg+hsZNk/391j3+qVLD6vEK4UIYwHupBWyjt4kWLeTmFg==}
+  '@storybook/web-components-vite@11.0.5':
+    resolution: {integrity: sha512-mGXTyL+uZVCDe/sxU1i8CBHKXBltVIOAddY5rIE2NCB+UhUiJ77Yh8iF6D7sR+WH5jwuzCaWrORYuENfHlSgfg==}
     peerDependencies:
-      storybook: ^11.0.4
+      storybook: ^11.0.5
       typescript: ^5.9.0 || ^6.0.0 || ^7.0.0
       vite: ^6.3.0 || ^7.0.0 || ^8.0.0
 
-  '@storybook/web-components@11.0.4':
-    resolution: {integrity: sha512-jK5dbQXTcI4KGqeZXoEuu2y5Bh1evVgIsWa0qISfLkEjfLDT4NfDVEdx2xWsnoZB4UM416hFMvfhfM/lkIq1MA==}
+  '@storybook/web-components@11.0.5':
+    resolution: {integrity: sha512-j3xvrR1SsTOPLW+FvuHdEB9LapwWT5ccj+oGWR1ykyVIFaU4Wm6Za4q/84q3gsSAglcKnpjGbbDJ6AuAni/ekQ==}
     peerDependencies:
       lit: ^2.0.0 || ^3.0.0
-      storybook: ^11.0.4
+      storybook: ^11.0.5
       typescript: ^5.9.0 || ^6.0.0 || ^7.0.0
 
   '@stylistic/eslint-plugin@6.1.0':
@@ -3106,8 +3106,8 @@ packages:
   std-env@4.3.0:
     resolution: {integrity: sha512-OtU/EgQ1kIm5KwqQpBC6ZEMXrZRui11w8zgfTWp8cdO9B8OaPsbA8bTHO2P+HNo1VlUTGMVBwPhydu6poeXiag==}
 
-  storybook@11.0.4:
-    resolution: {integrity: sha512-E2AU/jVZId9VIOszh3AuKg7tdygSOfop/UwUUrkGKCNNtpkyPdpjkUciz9m4gjAmDJN0th0VfRr0B6FY7OH27w==}
+  storybook@11.0.5:
+    resolution: {integrity: sha512-Qiz/9POV4OBDEPXPVE7KgRVKThXiqRZPiJ8JNyZgYqoTDb/kaNWB5xfviUUqG3E4UoIXuE+fsAgq5qutDdH0xw==}
     hasBin: true
     peerDependencies:
       '@types/react': ^18.0.0 || ^19.0.0
@@ -4504,14 +4504,14 @@ snapshots:
 
   '@shoelace-style/localize@3.2.3': {}
 
-  '@storybook/addon-a11y@11.0.4(storybook@11.0.4(@types/react@19.3.3)(react@19.3.1))':
+  '@storybook/addon-a11y@11.0.4(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))':
     dependencies:
       axe-core: 4.14.1
-      storybook: 11.0.4(@types/react@19.3.3)(react@19.3.1)
+      storybook: 11.0.5(@types/react@19.3.3)(react@19.3.1)
 
-  '@storybook/builder-vite@11.0.4(storybook@11.0.4(@types/react@19.3.3)(react@19.3.1))(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.15))':
+  '@storybook/builder-vite@11.0.5(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.15))':
     dependencies:
-      storybook: 11.0.4(@types/react@19.3.3)(react@19.3.1)
+      storybook: 11.0.5(@types/react@19.3.3)(react@19.3.1)
       vite: 8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.15)
 
   '@storybook/global@5.0.0': {}
@@ -4520,23 +4520,23 @@ snapshots:
     dependencies:
       react: 19.3.1
 
-  '@storybook/web-components-vite@11.0.4(@typescript/typescript6@6.0.2)(lit@3.3.3)(storybook@11.0.4(@types/react@19.3.3)(react@19.3.1))(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.15))':
+  '@storybook/web-components-vite@11.0.5(@typescript/typescript6@6.0.2)(lit@3.3.3)(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.15))':
     dependencies:
-      '@storybook/builder-vite': 11.0.4(storybook@11.0.4(@types/react@19.3.3)(react@19.3.1))(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.15))
-      '@storybook/web-components': 11.0.4(@typescript/typescript6@6.0.2)(lit@3.3.3)(storybook@11.0.4(@types/react@19.3.3)(react@19.3.1))
-      storybook: 11.0.4(@types/react@19.3.3)(react@19.3.1)
+      '@storybook/builder-vite': 11.0.5(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.15))
+      '@storybook/web-components': 11.0.5(@typescript/typescript6@6.0.2)(lit@3.3.3)(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))
+      storybook: 11.0.5(@types/react@19.3.3)(react@19.3.1)
       typescript: '@typescript/typescript6@6.0.2'
       vite: 8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.15)
     transitivePeerDependencies:
       - lit
 
-  '@storybook/web-components@11.0.4(@typescript/typescript6@6.0.2)(lit@3.3.3)(storybook@11.0.4(@types/react@19.3.3)(react@19.3.1))':
+  '@storybook/web-components@11.0.5(@typescript/typescript6@6.0.2)(lit@3.3.3)(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))':
     dependencies:
       '@wc-toolkit/cem-generator': 0.2.10
       '@wc-toolkit/cem-generator-lit': 0.1.27
       custom-elements-manifest: 2.1.0
       lit: 3.3.3
-      storybook: 11.0.4(@types/react@19.3.3)(react@19.3.1)
+      storybook: 11.0.5(@types/react@19.3.3)(react@19.3.1)
       tiny-invariant: 1.3.3
       ts-dedent: 2.3.0
       typescript: '@typescript/typescript6@6.0.2'
@@ -6320,7 +6320,7 @@ snapshots:
 
   std-env@4.3.0: {}
 
-  storybook@11.0.4(@types/react@19.3.3)(react@19.3.1):
+  storybook@11.0.5(@types/react@19.3.3)(react@19.3.1):
     dependencies:
       '@storybook/global': 5.0.0
       '@storybook/icons': 2.2.0(react@19.3.1)

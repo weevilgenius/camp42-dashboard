@@ -31,7 +31,7 @@
   "devDependencies": {
     "@camp42/mocks": "workspace:*",
     "@playwright/test": "^1.66.0",
-    "@storybook/addon-a11y": "^11.0.5",
+    "@storybook/addon-a11y": "^11.0.6",
     "@storybook/web-components-vite": "^11.0.5",
     "@types/mithril": "^2.2.9",
     "@vitest/coverage-v8": "^5.1.2",

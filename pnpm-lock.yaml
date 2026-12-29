@@ -208,8 +208,8 @@ importers:
         specifier: ^10.17.0
         version: 10.17.0
       eslint-plugin-storybook:
-        specifier: ^11.1.0
-        version: 11.1.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)
+        specifier: ^11.1.1
+        version: 11.1.1(@typescript/typescript6@6.0.2)(eslint@10.17.0)
       eslint-plugin-unused-imports:
         specifier: ^4.4.1
         version: 4.4.1(@typescript-eslint/eslint-plugin@8.77.0(@typescript-eslint/parser@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0))(@typescript/typescript6@6.0.2)(eslint@10.17.0))(eslint@10.17.0)
@@ -2108,8 +2108,8 @@ packages:
     resolution: {integrity: sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA==}
     engines: {node: '>=10'}
 
-  eslint-plugin-storybook@11.1.0:
-    resolution: {integrity: sha512-J/6IxUJ/qQa0x7nthmJhzVHZbpWxhY+2/RDcN+mhT7yUAx6j6Z9k5BEExKTKSvkbw7NZ858LNBqRWBsSxe60kw==}
+  eslint-plugin-storybook@11.1.1:
+    resolution: {integrity: sha512-eWr63CdW1m2ywfGZ3V40rdZdYW/ZOI07GREAvj6GxNbq26OGlFKVY47T1OBxvSHsqy66PWXwzeQydJhTX35sWg==}
     peerDependencies:
       eslint: '>=8'
 
@@ -5100,7 +5100,7 @@ snapshots:
 
   escape-string-regexp@4.0.0: {}
 
-  eslint-plugin-storybook@11.1.0(@typescript/typescript6@6.0.2)(eslint@10.17.0):
+  eslint-plugin-storybook@11.1.1(@typescript/typescript6@6.0.2)(eslint@10.17.0):
     dependencies:
       '@typescript-eslint/types': 8.77.0
       '@typescript-eslint/utils': 8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)
